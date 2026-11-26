@@ -1,0 +1,92 @@
+%% CV in English (moderncv, banking style). Generates CV-last.pdf
+%% Build: pdflatex CV-last && bibtex CV-last && pdflatex CV-last && pdflatex CV-last
+\documentclass[10pt,a4paper,sans]{moderncv}
+\moderncvstyle{banking}
+\moderncvcolor{blue}
+\usepackage[utf8]{inputenc}
+\usepackage{lmodern}
+\usepackage[scale=0.8]{geometry}
+% match the look of the 2024 version (classic moderncv blue, bold blue name, no page numbers)
+\definecolor{color1}{rgb}{0.22,0.45,0.70}
+\colorlet{lastnamecolor}{color1}
+\colorlet{firstnamecolor}{color1}
+\colorlet{sectioncolor}{color1}
+\colorlet{bodyrulecolor}{color1}
+\renewcommand*{\namefont}{\Huge\bfseries\upshape}
+\nopagenumbers{}
+\makeatletter
+\renewcommand*{\bibliographyitemlabel}{[\arabic{enumiv}]}
+\makeatother
+
+% personal data
+\name{Guillermo Federico}{Olmedo}
+\phone[mobile]{+56 9 3456 7698}
+\email{guillermo.olmedo@gmail.com}
+\social[linkedin]{guillermo-olmedo}
+\social[orcid]{0000-0002-4482-3266}
+\social[googlescholar]{fIJJksIAAAAJ}
+\social[github]{midraed}
+
+\begin{document}
+\makecvtitle
+
+\section{About me}
+With over 15 years of experience in agriculture and forestry research and management, I am currently the
+Environmental and Social Value Manager at ARAUCO, one of the largest forestry companies in the world, and a Board
+Director of the International Sustainable Forestry Coalition (ISFC). Previously, I led the 'Climate Action and Landscapes'
+team at ARAUCO, responsible for implementing the landscape-focused management model, which enables the integration of
+the company's forest production with environmental conservation, biodiversity, and climate change mitigation, within
+the context of promoting economic and social development.
+
+My previous roles include working as a Principal Researcher and Head of Division at Bioforest (the research center for
+ARAUCO), as International Consultant at FAO, as Soil Information Regional Representative at the Global Soil Partnership,
+and as Head of the Geomatics and Precision Agriculture Lab at INTA. I have also been involved in teaching and coordinating
+academic programs at the Universidad Nacional de Cuyo in Mendoza, Argentina. I have published multiple papers in
+prestigious journals and obtained a certification in Forest Carbon Management from the University of British Columbia.
+My mission is to leverage my expertise in soil science, water use, forestry, and data analysis to enhance the
+sustainability and productivity of forest and agricultural ecosystems.
+
+\section{Education}
+\cventry{2001--2008}{Agronomic Engineer}{Universidad Nacional de Cuyo}{Mendoza, Argentina}{}{}
+\cventry{2022}{Forest Carbon Management, Certificate}{University of British Columbia}{Vancouver, Canada}{}{}
+\cventry{2023}{Incident Command System ICS i100, Certificate}{Fundación SOFOFA}{Chile}{}{}
+
+\section{Doctorado en Cs Agrarias (Ongoing)}
+\textbf{Title}: \textit{Estimación de la Evapotranspiración Real de Vid Mediante Modelos Físicos y Sensores Remotos, a Escala Planta, Parcelaria y Regional.}\\
+\textbf{Supervisors}: Samuel Ortega-Farías, Rosana Celia Vallone\\
+\textbf{University}: Universidad Nacional de Cuyo
+
+\section{Research Impact}
+\textbf{H-index}: 16\\
+\textbf{i10-index}: 26\\
+\textbf{Total Citations}: 1,599 \textit{(Google Scholar, November 2026)}
+
+\section{Professional Experience}
+\cventry{2025--present}{Board Director (part-time)}{International Sustainable Forestry Coalition (ISFC)}{London, United Kingdom}{}{}
+\cventry{2024--present}{Environmental and Social Value Manager}{ARAUCO}{Concepción, Chile}{}{}
+\cventry{2023--2025}{Climate Action and Landscapes Manager}{ARAUCO}{Concepción, Chile}{}{}
+\cventry{2021--2023}{Head of Division: Ecosystems, (Forest) Productivity, and Climate Change}{Investigaciones Forestales Bioforest SA}{Concepción, Chile}{}{}
+\cventry{2015--2019}{Head of Lab: Geomatics and Precision Agriculture}{INTA}{Mendoza, Argentina}{}{}
+\cventry{2017--2019}{International Consultant}{Food and Agriculture Organization of the United Nations}{Rome, Italy}{}{}
+\cventry{2013--2016}{Capacity Building and Regional Representative}{Global Soil Partnership - FAO}{South America}{}{}
+
+\section{Research Experience}
+\cventry{2019--2025}{Principal Researcher: Forest Carbon and Soils}{Investigaciones Forestales Bioforest SA}{Concepción, Chile}{}{}
+\cventry{2011--2018}{Research Fellow: Soil and Water}{INTA}{Mendoza, Argentina}{}{}
+
+\section{Teaching Experience}
+\cventry{2018--2019}{Profesor Adjunto: Suelos}{Universidad Nacional de Cuyo}{Mendoza, Argentina}{}{}
+\cventry{2016--2019}{Jefe de trabajos prácticos: Geomática y Agricultura de Precisión}{Universidad Nacional de Cuyo}{Mendoza, Argentina}{}{}
+\cventry{2014--2017}{Docente y coordinador de módulo: Maestría de Viticultura y Enología}{Universidad Nacional de Cuyo}{Mendoza, Argentina}{}{}
+
+\section{Languages}
+\cvlanguage{Spanish}{C2}{Native proficiency}
+\cvlanguage{English}{C1}{Working proficiency}
+\cvlanguage{Portuguese}{A2}{Beginner}
+
+\renewcommand{\refname}{Publications (last 5 years)}
+\nocite{*}
+\bibliographystyle{unsrt}
+\bibliography{recent}
+
+\end{document}
